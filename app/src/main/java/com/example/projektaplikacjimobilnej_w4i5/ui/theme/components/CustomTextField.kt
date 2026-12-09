@@ -60,8 +60,8 @@ fun CustomTextField(
             focusedContainerColor = Color.White,
             unfocusedContainerColor = Color.White,
             errorContainerColor = Color.White,
-            focusedBorderColor = Color.Green,
-            unfocusedBorderColor = Color.Green,
+            focusedBorderColor = Colors.Primary,
+            unfocusedBorderColor = Colors.Primary,
             errorBorderColor = Color.Red,
         )
     )
